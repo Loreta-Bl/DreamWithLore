@@ -1,0 +1,156 @@
+// ============================================
+// VARIABLES - Premium Luxury Theme
+// ============================================
+
+// Primary Colors - Elegant Rose Gold
+$primary-color: #c9a0a0;
+$primary-light: #e0c4c4;
+$primary-dark: #a67c7c;
+
+// Secondary Colors - Soft Blush
+$secondary-color: #f5e6e8;
+$secondary-light: #fdf5f6;
+$secondary-dark: #e8d0d3;
+
+// Accent Colors - Warm Gold
+$accent-color: #d4a574;
+$accent-light: #e8c9a8;
+$accent-dark: #b8895a;
+
+// Luxury Gold
+$gold: #c9a227;
+$gold-light: #e8d48a;
+$gold-dark: #a68b1f;
+
+// Background Colors
+$bg-light: #faf7f5;
+$bg-cream: #fefcfa;
+$bg-pink: #fdf5f6;
+$bg-white: #ffffff;
+$bg-gradient: linear-gradient(135deg, #faf7f5 0%, #f5e6e8 50%, #fdf5f6 100%);
+
+// Text Colors
+$text-dark: #2d2a2a;
+$text-light: #6b6363;
+$text-muted: #9a9090;
+$text-white: #ffffff;
+
+// Neutral Colors
+$white: #ffffff;
+$black: #000000;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+
+// Status Colors
+$success-color: #4caf50;
+$warning-color: #ff9800;
+$danger-color: #e91e63;
+$info-color: #00bcd4;
+
+// Font Families
+$font-primary: 'Poppins', sans-serif;
+$font-heading: 'Playfair Display', serif;
+$font-monospace: 'Courier New', monospace;
+
+// Font Sizes
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-md: 1.125rem;
+$font-size-lg: 1.25rem;
+$font-size-xl: 1.5rem;
+$font-size-2xl: 2rem;
+$font-size-3xl: 2.5rem;
+$font-size-4xl: 3rem;
+$font-size-5xl: 3.5rem;
+$font-size-6xl: 4.5rem;
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.75;
+$line-height-loose: 2;
+
+// Spacing Scale
+$spacing-0: 0;
+$spacing-1: 0.25rem;
+$spacing-2: 0.5rem;
+$spacing-3: 0.75rem;
+$spacing-4: 1rem;
+$spacing-5: 1.25rem;
+$spacing-6: 1.5rem;
+$spacing-8: 2rem;
+$spacing-10: 2.5rem;
+$spacing-12: 3rem;
+$spacing-16: 4rem;
+$spacing-20: 5rem;
+$spacing-24: 6rem;
+
+// Border Radius
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-xl: 24px;
+$radius-2xl: 32px;
+$radius-full: 50%;
+$radius-pill: 9999px;
+
+// Box Shadows - Softer, more elegant
+$shadow-sm: 0 2px 8px rgba(201, 160, 160, 0.08);
+$shadow-md: 0 4px 20px rgba(201, 160, 160, 0.12);
+$shadow-lg: 0 8px 40px rgba(201, 160, 160, 0.15);
+$shadow-xl: 0 12px 60px rgba(201, 160, 160, 0.2);
+$shadow-2xl: 0 25px 80px rgba(201, 160, 160, 0.25);
+$shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+$shadow-glow: 0 0 40px rgba(201, 160, 160, 0.3);
+
+// Z-Index Scale
+$z-dropdown: 1000;
+$z-sticky: 1020;
+$z-fixed: 1030;
+$z-modal-backdrop: 1040;
+$z-modal: 1050;
+$z-popover: 1060;
+$z-tooltip: 1070;
+
+// Breakpoints
+$breakpoint-xs: 0;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+
+// Container Max Widths
+$container-sm: 540px;
+$container-md: 720px;
+$container-lg: 960px;
+$container-xl: 1140px;
+$container-xxl: 1320px;
+
+// Transitions
+$transition-fast: 0.2s;
+$transition-normal: 0.3s;
+$transition-slow: 0.5s;
+$transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
+$transition-timing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+// Blur effects
+$blur-sm: 4px;
+$blur-md: 8px;
+$blur-lg: 16px;
+$blur-xl: 24px;

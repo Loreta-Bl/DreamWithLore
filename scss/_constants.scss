@@ -1,0 +1,107 @@
+// ============================================
+// CONSTANTS - Vlera fikse që nuk ndryshojnë
+// ============================================
+
+// Layout Constants
+$navbar-height: 70px;
+$footer-min-height: 300px;
+$sidebar-width: 280px;
+$content-max-width: 1200px;
+
+// Product Card Constants
+$product-card-width: 280px;
+$product-card-height: 380px;
+$product-image-height: 200px;
+$product-badge-size: 60px;
+
+// Button Constants
+$btn-height-sm: 32px;
+$btn-height-md: 42px;
+$btn-height-lg: 52px;
+$btn-padding-x: 30px;
+$btn-padding-y: 12px;
+
+// Input Constants
+$input-height: 48px;
+$input-padding-x: 15px;
+$input-padding-y: 12px;
+$input-border-width: 1px;
+
+// Modal Constants
+$modal-sm: 300px;
+$modal-md: 500px;
+$modal-lg: 800px;
+$modal-xl: 1140px;
+
+// Card Constants
+$card-border-radius: 15px;
+$card-padding: 20px;
+$card-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+// Icon Sizes
+$icon-xs: 12px;
+$icon-sm: 16px;
+$icon-md: 24px;
+$icon-lg: 32px;
+$icon-xl: 48px;
+$icon-2xl: 64px;
+
+// Avatar Sizes
+$avatar-xs: 24px;
+$avatar-sm: 32px;
+$avatar-md: 48px;
+$avatar-lg: 64px;
+$avatar-xl: 96px;
+
+// Badge Constants
+$badge-padding-x: 10px;
+$badge-padding-y: 5px;
+$badge-font-size: 0.75rem;
+$badge-border-radius: 15px;
+
+// Toast Constants
+$toast-width: 350px;
+$toast-padding: 15px;
+$toast-border-radius: 15px;
+
+// Animation Durations
+$animation-duration-fast: 150ms;
+$animation-duration-normal: 300ms;
+$animation-duration-slow: 500ms;
+$animation-duration-slower: 1000ms;
+
+// Grid Constants
+$grid-columns: 12;
+$grid-gutter-width: 30px;
+$grid-row-gap: 30px;
+
+// Image Aspect Ratios
+$aspect-ratio-square: 1;
+$aspect-ratio-landscape: 16 / 9;
+$aspect-ratio-portrait: 3 / 4;
+$aspect-ratio-wide: 21 / 9;
+
+// Opacity Levels
+$opacity-0: 0;
+$opacity-25: 0.25;
+$opacity-50: 0.5;
+$opacity-75: 0.75;
+$opacity-100: 1;
+
+// Blur Values
+$blur-sm: 4px;
+$blur-md: 8px;
+$blur-lg: 16px;
+$blur-xl: 24px;
+
+// Hero Section
+$hero-min-height: 100vh;
+$hero-padding-top: 100px;
+
+// Section Padding
+$section-padding-y: 80px;
+$section-padding-y-mobile: 50px;
+
+// Social Icon
+$social-icon-size: 40px;
+$social-icon-gap: 15px;
