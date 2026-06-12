@@ -10,8 +10,8 @@ const { createProxyMiddleware } = require('http-proxy-middleware');
 const path = require('path');
 const { spawn } = require('child_process');
 
-const PORT = 8080;
-const JSON_SERVER_PORT = 3000;
+const PORT = Number(process.env.PORT) || 8080;
+const JSON_SERVER_PORT = Number(process.env.JSON_SERVER_PORT) || 3000;
 
 const app = express();
 

@@ -1,24 +1,16 @@
 {
-  "name": "nura-beauty",
-  "version": "1.0.0",
-  "description": "Nura Beauty - Premium Skincare E-commerce",
-  "main": "index.html",
+  "name": "dreamwithlore",
+  "version": "2.0.0",
+  "description": "DreamWithLore - Node.js + React E-commerce",
   "scripts": {
-    "start": "npx json-server db.json --port 3000 --static .",
-    "server": "npx json-server db.json --port 3000 --static .",
-    "sass": "sass --watch scss/main.scss:css/main.css",
-    "api-only": "npx json-server db.json --port 3000"
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
   },
-  "keywords": [
-    "beauty",
-    "skincare",
-    "ecommerce"
-  ],
-  "author": "Loreta",
-  "license": "ISC",
-  "dependencies": {
-    "express": "^4.22.1",
-    "http-proxy-middleware": "^2.0.9",
-    "json-server": "^1.0.0-beta.12"
+  "devDependencies": {
+    "concurrently": "^9.1.2"
   }
 }

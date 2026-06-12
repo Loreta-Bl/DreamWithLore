@@ -390,6 +390,86 @@
       "tax": 3.04,
       "total": 47.03,
       "status": "confirmed"
+    },
+    {
+      "id": "f976",
+      "date": "2026-04-11T16:34:48.177Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        },
+        {
+          "productId": "6",
+          "name": "Night Repair Cream",
+          "price": 52,
+          "image": "images/product-6.jpg",
+          "size": "50ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "3233"
+      },
+      "subtotal": 97,
+      "shippingCost": 0,
+      "tax": 7.76,
+      "total": 104.76,
+      "status": "confirmed"
+    },
+    {
+      "id": "1770",
+      "date": "2026-05-13T08:12:19.036Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "0098"
+      },
+      "subtotal": 45,
+      "shippingCost": 5.99,
+      "tax": 3.6,
+      "total": 54.59,
+      "status": "confirmed"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

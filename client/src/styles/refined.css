@@ -1,0 +1,93 @@
+/* Subtle refined polish — visual only, no theme overrides */
+
+.products-refined {
+  position: relative;
+  background: linear-gradient(180deg, #fefcfa 0%, #faf8f6 100%);
+}
+
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.category-pill {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 160, 160, 0.25);
+  background: #fff;
+  color: #6b6363;
+  font-size: 0.85rem;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.category-pill:hover {
+  border-color: #c9a0a0;
+  color: #a67c7c;
+}
+
+.category-pill.active {
+  background: linear-gradient(135deg, #c9a0a0, #a67c7c);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 16px rgba(201, 160, 160, 0.3);
+}
+
+.product-card-refined .product-image,
+.product-card .product-image {
+  aspect-ratio: 1 / 1;
+  padding: 1.25rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #faf7f5 0%, #fdf5f6 100%);
+}
+
+.product-card-refined .product-image img,
+.product-card .product-image img {
+  width: auto;
+  height: auto;
+  max-width: 88%;
+  max-height: 88%;
+  object-fit: contain;
+  transition: transform 0.45s ease;
+}
+
+.product-card-refined:hover .product-image img,
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+  animation: fadeUpSoft 0.5s ease-out both;
+}
+
+@keyframes fadeUpSoft {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.product-card-refined {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.product-card-refined:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(201, 160, 160, 0.18);
+}
+
+.products-loading-text {
+  color: #9a9090;
+  padding: 3rem 0;
+}
+
+@media (max-width: 768px) {
+  .category-pill {
+    font-size: 0.78rem;
+    padding: 0.35rem 0.85rem;
+  }
+}

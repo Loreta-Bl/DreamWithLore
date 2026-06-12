@@ -1,0 +1,14 @@
+{
+  "name": "dreamwithlore-server",
+  "version": "1.0.0",
+  "description": "DreamWithLore API - Node.js Express",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.1"
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Moonlit Glow Serum",
+      "description": "Advanced Vitamin C serum with hyaluronic acid and moonflower extract for brighter, smoother, luminous skin.",
+      "shortDesc": "Vitamin C brightening serum",
+      "price": 48,
+      "oldPrice": null,
+      "image": "images/product-1.jpg",
+      "badge": "Bestseller",
+      "category": "serum",
+      "rating": 4.9,
+      "reviews": 412,
+      "ingredients": ["Vitamin C", "Moonflower Extract", "Hyaluronic Acid", "Niacinamide"],
+      "size": "30ml",
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "name": "Velvet Rose Elixir",
+      "description": "Luxurious deep hydration cream with Bulgarian rose water, silk proteins and ceramides for soft, dewy skin.",
+      "shortDesc": "Deep hydration cream",
+      "price": 42,
+      "oldPrice": null,
+      "image": "images/product-2.jpg",
+      "badge": "Popular",
+      "category": "moisturizer",
+      "rating": 4.8,
+      "reviews": 318,
+      "ingredients": ["Bulgarian Rose Water", "Silk Proteins", "Squalane", "Ceramides"],
+      "size": "50ml",
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "name": "Rose Silk Lip Nectar",
+      "description": "Intensive nourishing lip treatment with rose hip oil, shea butter and vitamin E for lasting softness.",
+      "shortDesc": "Nourishing lip treatment",
+      "price": 24,
+      "oldPrice": 32,
+      "image": "images/product-3.jpg",
+      "badge": "Sale",
+      "category": "lips",
+      "rating": 4.7,
+      "reviews": 256,
+      "ingredients": ["Rose Hip Oil", "Vitamin E", "Shea Butter", "Beeswax"],
+      "size": "15ml",
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "name": "Botanic Cleanse Gel",
+      "description": "Gentle botanical cleansing gel with green tea, chamomile and cucumber that refreshes without stripping.",
+      "shortDesc": "Gentle cleansing gel",
+      "price": 36,
+      "oldPrice": null,
+      "image": "images/product-4.jpg",
+      "badge": "New",
+      "category": "cleanser",
+      "rating": 4.8,
+      "reviews": 189,
+      "ingredients": ["Green Tea", "Chamomile", "Cucumber", "Aloe Vera"],
+      "size": "150ml",
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "Golden Petal Toner",
+      "description": "Balancing rose water toner with witch hazel and glycolic acid to refine pores and restore radiance.",
+      "shortDesc": "Balancing rose toner",
+      "price": 30,
+      "oldPrice": 38,
+      "image": "images/product-5.jpg",
+      "badge": "Sale",
+      "category": "toner",
+      "rating": 4.9,
+      "reviews": 274,
+      "ingredients": ["Damask Rose Water", "Witch Hazel", "Glycolic Acid", "Panthenol"],
+      "size": "200ml",
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "Midnight Bloom Cream",
+      "description": "Intensive overnight renewal cream with retinol, peptides and orchid extract for visibly smoother skin.",
+      "shortDesc": "Overnight renewal cream",
+      "price": 58,
+      "oldPrice": null,
+      "image": "images/product-6.jpg",
+      "badge": "Bestseller",
+      "category": "cream",
+      "rating": 4.9,
+      "reviews": 445,
+      "ingredients": ["Retinol", "Peptides", "Orchid Extract", "Collagen"],
+      "size": "50ml",
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "Crystal Dew Essence",
+      "description": "Lightweight hydrating essence with snow mushroom and beta-glucan for deep, lasting moisture.",
+      "shortDesc": "Hydrating essence",
+      "price": 52,
+      "oldPrice": null,
+      "image": "images/product-7.jpg",
+      "badge": "New",
+      "category": "serum",
+      "rating": 4.8,
+      "reviews": 167,
+      "ingredients": ["Snow Mushroom", "Beta-Glucan", "Panthenol", "Squalane"],
+      "size": "100ml",
+      "inStock": true
+    },
+    {
+      "id": "8",
+      "name": "Aurora Silk Mask",
+      "description": "Luxurious overnight sleeping mask with silk amino acids and lavender for restored, glowing skin.",
+      "shortDesc": "Overnight sleeping mask",
+      "price": 44,
+      "oldPrice": 55,
+      "image": "images/product-8.jpg",
+      "badge": "Sale",
+      "category": "mask",
+      "rating": 4.7,
+      "reviews": 203,
+      "ingredients": ["Silk Amino Acids", "Lavender", "Cloudberry", "Squalane"],
+      "size": "75ml",
+      "inStock": true
+    }
+  ],
+  "users": [
+    {
+      "id": "27c0",
+      "name": "Loreta",
+      "email": "loretabilalli3@gmail.com",
+      "password": "lori123",
+      "role": "organizer",
+      "createdAt": "2026-03-06T23:26:18.558Z"
+    },
+    {
+      "id": "238d",
+      "name": "Loreta",
+      "email": "loretabilalli8@gmail.com",
+      "password": "lori123",
+      "role": "admin",
+      "createdAt": "2026-03-06T23:49:01.796Z"
+    },
+    {
+      "id": "21a8",
+      "name": "Loreta",
+      "email": "loretabilalli9@gmail.com",
+      "password": "loreta123",
+      "role": "customer",
+      "createdAt": "2026-03-11T09:21:50.234Z"
+    },
+    {
+      "id": "9b00",
+      "name": "Olta",
+      "email": "olta@gmail.com",
+      "password": "olta123",
+      "role": "customer",
+      "createdAt": "2026-03-13T20:07:40.052Z"
+    },
+    {
+      "id": "6b77",
+      "name": "AdeaOlta",
+      "email": "loreta@gmail.com",
+      "password": "loreta123",
+      "role": "customer",
+      "createdAt": "2026-04-06T19:39:58.667Z"
+    },
+    {
+      "id": "1",
+      "name": "loreta",
+      "email": "loretabilalli@gmail.com",
+      "password": "ensari123",
+      "role": "customer",
+      "createdAt": "2026-06-12T16:25:00.985Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "0be2",
+      "date": "2026-03-06T23:22:41.140Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "4",
+          "name": "Botanic Cleanse Gel",
+          "price": 32,
+          "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=400&fit=crop&q=80",
+          "size": "150ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "123",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "7234"
+      },
+      "subtotal": 32,
+      "shippingCost": 5.99,
+      "tax": 2.56,
+      "total": 40.550000000000004,
+      "status": "shipped"
+    },
+    {
+      "id": "c59e",
+      "date": "2026-03-06T23:29:49.164Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "4",
+          "name": "Botanic Cleanse Gel",
+          "price": 32,
+          "image": "images/product-4.jpg",
+          "size": "150ml",
+          "quantity": 1
+        },
+        {
+          "productId": "3",
+          "name": "Velisse Lip Nectar",
+          "price": 22,
+          "image": "images/product-3.jpg",
+          "size": "15ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "121",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "0234"
+      },
+      "subtotal": 54,
+      "shippingCost": 0,
+      "tax": 4.32,
+      "total": 58.32,
+      "status": "confirmed"
+    },
+    {
+      "id": "1dd9",
+      "date": "2026-03-06T23:49:57.292Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        },
+        {
+          "productId": "5",
+          "name": "Rose Glow Toner",
+          "price": 28,
+          "image": "images/product-5.jpg",
+          "size": "200ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "1234r",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "4455"
+      },
+      "subtotal": 73,
+      "shippingCost": 0,
+      "tax": 5.84,
+      "total": 78.84,
+      "status": "confirmed"
+    },
+    {
+      "id": "1741",
+      "date": "2026-03-07T12:08:40.659Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "3",
+          "name": "Velisse Lip Nectar",
+          "price": 22,
+          "image": "images/product-3.jpg",
+          "size": "15ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "3456"
+      },
+      "subtotal": 22,
+      "shippingCost": 5.99,
+      "tax": 1.76,
+      "total": 29.750000000000004,
+      "status": "shipped"
+    },
+    {
+      "id": "1969",
+      "date": "2026-03-11T09:22:23.115Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "5623"
+      },
+      "subtotal": 45,
+      "shippingCost": 5.99,
+      "tax": 3.6,
+      "total": 54.59,
+      "status": "processing"
+    },
+    {
+      "id": "a30d",
+      "date": "2026-04-06T19:26:41.721Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "2",
+          "name": "HydraSilk Moisturizer",
+          "price": 38,
+          "image": "images/product-2.jpg",
+          "size": "50ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "paypal",
+        "cardLast4": null
+      },
+      "subtotal": 38,
+      "shippingCost": 5.99,
+      "tax": 3.04,
+      "total": 47.03,
+      "status": "confirmed"
+    },
+    {
+      "id": "f976",
+      "date": "2026-04-11T16:34:48.177Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        },
+        {
+          "productId": "6",
+          "name": "Night Repair Cream",
+          "price": 52,
+          "image": "images/product-6.jpg",
+          "size": "50ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "3233"
+      },
+      "subtotal": 97,
+      "shippingCost": 0,
+      "tax": 7.76,
+      "total": 104.76,
+      "status": "confirmed"
+    },
+    {
+      "id": "1770",
+      "date": "2026-05-13T08:12:19.036Z",
+      "email": "loretabilalli8@gmail.com",
+      "customerName": "loreta bilalli",
+      "items": [
+        {
+          "productId": "1",
+          "name": "Radiance Renewal Serum",
+          "price": 45,
+          "image": "images/product-1.jpg",
+          "size": "30ml",
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "name": "loreta bilalli",
+        "email": "loretabilalli8@gmail.com",
+        "phone": "+383489341294",
+        "address": "vushtrri",
+        "apartment": "12",
+        "city": "vushtrri",
+        "state": "12",
+        "zip": "42000",
+        "country": "Kosovo"
+      },
+      "payment": {
+        "method": "card",
+        "cardLast4": "0098"
+      },
+      "subtotal": 45,
+      "shippingCost": 5.99,
+      "tax": 3.6,
+      "total": 54.59,
+      "status": "confirmed"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
